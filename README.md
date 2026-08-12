@@ -1,11 +1,3 @@
-# Update
-
-I will no longer work on Cleanrot Editor publicly due to how the dynastywarriors subreddit reacted. I have endured a lot of hate and ungrateful behavior despite doing all of the reversing on my own and making good software for making modding accessible. I am not paid to do any of this and I am done. Going forward, games I build modding software for will be other games such as RWBY GE. If I develop any further software for modding games owned by Koei Tecmo, the software will be private unless I change my mind
-
-With that established, I will release what i currently have to share for the public. I will not make a guide on how to use, this repository will be archvied with the download accessible but with how immature the redditors were, I have no desire to write up a usage guide.
-
-Barouhcruz (G1A/G2A animation editor) will be private along with newer versions of Cleanrot Editor (will have new modes like brush mode that allows modding the vertex of anything on the model currently hovered over, among many other advanced features).
-
 # Cleanrot Editor Public Version 0.9
 
 Cleanrot Editor is a GUI G1M modding tool, inspired by Skyrim's Bodyslide but for Koei Tecmo games that use the G1M format. Meant to be used with Aldnoah Engine
