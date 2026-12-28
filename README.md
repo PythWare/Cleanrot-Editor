@@ -1,3 +1,7 @@
+# Update
+
+Cleanrot Editor is no longer being worked on since my Katsuki's Meshworks is the successor, for more details https://github.com/PythWare/Katsukis-Meshworks
+
 # Cleanrot Editor Public Version 0.9
 
 Cleanrot Editor is a GUI G1M modding tool, inspired by Skyrim's Bodyslide but for Koei Tecmo games that use the G1M format. Meant to be used with Aldnoah Engine
