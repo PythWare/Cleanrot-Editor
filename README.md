@@ -1,4 +1,4 @@
-# Update
+# Update as of 12/28/2026
 
 Cleanrot Editor is no longer being worked on since my Katsuki's Meshworks is the successor, for more details https://github.com/PythWare/Katsukis-Meshworks
 
